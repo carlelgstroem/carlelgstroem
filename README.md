@@ -25,7 +25,7 @@
 <table align="center">
   <tr>
     <td align="center" width="130">
-      <a href="https://github.com/obgm/libcoap/commits?author=carlelgstroem">
+      <a href="https://github.com/obgm/libcoap">
         <img src="https://github.com/obgm.png?size=120" height="56" alt="libcoap" /><br/>
         <sub><b>libcoap</b></sub>
       </a>
