@@ -17,3 +17,20 @@
   <img width="20" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cmake/cmake-original.svg" height="40" alt="CMake" title="CMake" />
 </div>
+
+<br/>
+
+<h3 align="center">Open Source Contributions</h3>
+
+<table align="center">
+  <tr>
+    <td align="center" width="130">
+      <a href="https://github.com/obgm/libcoap/commits?author=carlelgstroem">
+        <img src="https://github.com/obgm.png?size=120" height="56" alt="libcoap" /><br/>
+        <sub><b>libcoap</b></sub>
+      </a>
+      <br/>
+      <sub>CoAP (RFC 7252) in C</sub>
+    </td>
+  </tr>
+</table>
